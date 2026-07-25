@@ -1,0 +1,287 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ==========================================
+   Global
+========================================== */
+html, body, [class*="css"] {
+    font-family: "Inter", sans-serif !important;
+}
+
+body {
+    background: #FFFFFF !important;
+}
+
+/* Hide Streamlit Branding */
+#MainMenu, footer, header {
+    visibility: hidden !important;
+}
+
+/* Main container */
+.block-container {
+    max-width: 1200px !important;
+    padding-top: 60px !important;
+    padding-bottom: 80px !important;
+}
+
+/* ==========================================
+   FORCE THEME COLORS (LIGHT)
+========================================== */
+html, body, .stApp, main, section {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+}
+
+.main .block-container {
+    background: #FFFFFF !important;
+}
+
+h1, h2, h3, h4, h5, h6, p, span, div {
+    color: #111111;
+}
+
+label {
+    color: #111111 !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    margin-bottom: 6px !important;
+}
+
+/* ==========================================
+   Hero Section
+========================================== */
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    background: #F3F4F6 !important; /* light grey */
+    border-radius: 20px;
+    margin-bottom: 32px;
+}
+
+.hero-badge {
+    background: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    padding: 6px 16px;
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #4B5563;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.hero-title {
+    font-size: 56px;
+    font-weight: 800;
+    color: #111111 !important;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 16px;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    color: #4B5563 !important;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   Cards (Native Streamlit Containers)
+========================================== */
+[data-testid="stVerticalBlockBorderWrapper"], .video-summary-card {
+    background: #F3F4F6 !important;
+    border: 1px solid #E5E7EB !important;
+    border-radius: 20px !important;
+    padding: 24px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03) !important;
+    transition: 0.3s ease !important;
+    margin-bottom: 12px;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    box-shadow: 0 12px 24px rgba(0,0,0,0.06) !important;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ==========================================
+   Inputs & Selectboxes
+========================================== */
+.stTextInput input, .stTextArea textarea, div[data-baseweb="select"] {
+    background: #FFFFFF !important;
+    border: 1px solid #E5E7EB !important;
+    border-radius: 12px !important;
+    color: #111111 !important;
+    font-size: 15px !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04) !important;
+    transition: 0.2s ease !important;
+}
+
+.stTextInput input {
+    height: 48px !important;
+    padding: 0 16px !important;
+}
+
+div[data-baseweb="select"] > div {
+    background-color: transparent !important;
+    border: none !important;
+    height: 48px !important;
+    display: flex;
+    align-items: center;
+}
+
+.stTextInput input:focus, .stTextArea textarea:focus, div[data-baseweb="select"]:focus-within {
+    border-color: #111111 !important;
+    box-shadow: 0 0 0 1px #111111 !important;
+    outline: none !important;
+}
+
+.stTextInput input::placeholder, textarea::placeholder {
+    color: #9CA3AF !important;
+}
+
+/* ==========================================
+   Buttons
+========================================== */
+.stButton>button {
+    background: #111111 !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 14px 24px !important;
+    height: 48px !important;
+    transition: 0.3s ease !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important;
+    width: 100%;
+}
+
+.stButton>button * {
+    color: #FFFFFF !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+}
+
+.stButton>button:hover {
+    background: #374151 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15) !important;
+}
+
+.stButton>button:active {
+    transform: translateY(0) !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1) !important;
+}
+
+/* ==========================================
+   Chat Interface
+========================================== */
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.chat-bubble {
+    padding: 16px 20px;
+    border-radius: 20px;
+    max-width: 80%;
+    font-size: 15px;
+    line-height: 1.6;
+    animation: fadeIn 0.3s ease;
+}
+
+.chat-user {
+    align-self: flex-end;
+    background: #F3F4F6;
+    color: #111111;
+    border-bottom-right-radius: 4px;
+    margin-left: auto;
+}
+
+.chat-ai {
+    align-self: flex-start;
+    background: #FFFFFF;
+    color: #111111;
+    border: 1px solid #E5E7EB;
+    border-bottom-left-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================
+   Typography Helpers
+========================================== */
+.text-muted {
+    color: #6B7280 !important;
+    font-size: 14px;
+}
+
+.text-bold {
+    font-weight: 600;
+}
+
+/* ==========================================
+   Transcript
+========================================== */
+.transcript-box {
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 20px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #374151;
+    background: #F3F4F6;
+    border-radius: 16px;
+    border: 1px solid #E5E7EB;
+    white-space: pre-wrap;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #D1D5DB;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #9CA3AF;
+}
+
+/* Streamlit Expander */
+.streamlit-expanderHeader {
+    font-weight: 600 !important;
+    color: #111111 !important;
+}
+
+/* Markdown adjustments */
+ul {
+    padding-left: 20px;
+}
+li {
+    margin-bottom: 8px;
+    color: #374151;
+}
+
+/* Spacing */
+.space {
+    height: 24px;
+}

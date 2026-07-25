@@ -1,0 +1,23 @@
+# Environment
+.env
+
+# Mac
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated audio/video files
+downloads/
+
+# Vector database
+vector_db/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Virtual environment
+.venv/
+venv/
+
